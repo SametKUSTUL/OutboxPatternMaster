@@ -1,0 +1,15 @@
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/bin/Debug/net8.0/OutboxPatternMaster.Application.deps.json
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/bin/Debug/net8.0/OutboxPatternMaster.Application.dll
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/bin/Debug/net8.0/OutboxPatternMaster.Application.pdb
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/bin/Debug/net8.0/OutboxPatternMaster.Domain.dll
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/bin/Debug/net8.0/OutboxPatternMaster.Domain.pdb
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/obj/Debug/net8.0/OutboxPatternMaster.Application.csproj.AssemblyReference.cache
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/obj/Debug/net8.0/OutboxPatternMaster.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/obj/Debug/net8.0/OutboxPatternMaster.Application.AssemblyInfoInputs.cache
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/obj/Debug/net8.0/OutboxPatternMaster.Application.AssemblyInfo.cs
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/obj/Debug/net8.0/OutboxPatternMaster.Application.csproj.CoreCompileInputs.cache
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/obj/Debug/net8.0/OutboxPa.883CB74E.Up2Date
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/obj/Debug/net8.0/OutboxPatternMaster.Application.dll
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/obj/Debug/net8.0/refint/OutboxPatternMaster.Application.dll
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/obj/Debug/net8.0/OutboxPatternMaster.Application.pdb
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Application/obj/Debug/net8.0/ref/OutboxPatternMaster.Application.dll

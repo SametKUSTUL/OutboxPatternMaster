@@ -1,0 +1,11 @@
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/bin/Debug/net8.0/OutboxPatternMaster.Domain.deps.json
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/bin/Debug/net8.0/OutboxPatternMaster.Domain.dll
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/bin/Debug/net8.0/OutboxPatternMaster.Domain.pdb
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/obj/Debug/net8.0/OutboxPatternMaster.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/obj/Debug/net8.0/OutboxPatternMaster.Domain.AssemblyInfoInputs.cache
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/obj/Debug/net8.0/OutboxPatternMaster.Domain.AssemblyInfo.cs
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/obj/Debug/net8.0/OutboxPatternMaster.Domain.csproj.CoreCompileInputs.cache
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/obj/Debug/net8.0/OutboxPatternMaster.Domain.dll
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/obj/Debug/net8.0/refint/OutboxPatternMaster.Domain.dll
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/obj/Debug/net8.0/OutboxPatternMaster.Domain.pdb
+/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/obj/Debug/net8.0/ref/OutboxPatternMaster.Domain.dll

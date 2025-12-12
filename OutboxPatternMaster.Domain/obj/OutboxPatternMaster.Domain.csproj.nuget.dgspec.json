@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/OutboxPatternMaster.Domain.csproj": {}
+  },
+  "projects": {
+    "/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/OutboxPatternMaster.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/OutboxPatternMaster.Domain.csproj",
+        "projectName": "OutboxPatternMaster.Domain",
+        "projectPath": "/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/OutboxPatternMaster.Domain.csproj",
+        "packagesPath": "/Users/sametkustul/.nuget/packages/",
+        "outputPath": "/Users/sametkustul/Repos/OutboxPatternMaster/OutboxPatternMaster.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/sametkustul/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/Users/sametkustul/.dotnet/sdk/10.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

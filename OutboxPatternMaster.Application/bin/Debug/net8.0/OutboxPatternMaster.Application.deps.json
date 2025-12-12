@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "OutboxPatternMaster.Application/1.0.0": {
+        "dependencies": {
+          "OutboxPatternMaster.Domain": "1.0.0"
+        },
+        "runtime": {
+          "OutboxPatternMaster.Application.dll": {}
+        }
+      },
+      "OutboxPatternMaster.Domain/1.0.0": {
+        "runtime": {
+          "OutboxPatternMaster.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "OutboxPatternMaster.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "OutboxPatternMaster.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
